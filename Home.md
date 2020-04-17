@@ -24,6 +24,6 @@ _Adentro de la carpeta clonada ejecuta un git de linea de comandos_
 `git push -u origin (Nombre de tu rama)`
 ## Descargar nueva version
 ***
-`git pull origin master`
+`git pull origin (Rama en la que esta lo nuevo)`
 
 
